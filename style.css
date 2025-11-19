@@ -1,0 +1,33 @@
+/* this is an epic css comment. They look like this i think */
+
+
+/* selectors are what your modifying */
+
+/* use # for id selectors */
+#maintitle
+{
+color: chartreuse;
+text-align: center;
+}
+
+
+
+#infobox
+{
+    padding: 100px;
+    border-color: black;
+    border: 10px;
+    background-color: orange;
+    margin: 50px;
+    text-align: center;
+}
+.keyword
+{
+    color: white;
+}
+/* use . for class selectors */
+.highlight
+{
+    font-weight: bold;
+    color: blueviolet;
+}
